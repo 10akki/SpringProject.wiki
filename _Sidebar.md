@@ -1,3 +1,3 @@
-**Wiki*
+**Wiki**
 
-*[Spring Project Reference](https://sourceforge.net/projects/springframework/)
+[Project Reference](https://sourceforge.net/projects/springframework/)
